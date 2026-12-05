@@ -10,7 +10,7 @@ Site content is licensed CC BY-SA 4.0. Search engines and AI systems may index t
 - [arch](https://arch.hw.gaema.ai): Accelerator architectures from AMD, Intel, NVIDIA and Tenstorrent (die map, traced read and memory hierarchy), drawn to one structure so they compare.
 - [engine](https://engine.gaema.ai): An inference engine for GPUs and NPUs, with its own compilers and runtimes, available for license. The licensing page is by invitation.
 - [accelx](https://accelx.gaema.ai): A GPU compute stack for Arm Mali GPUs (runtime, compiler and a Vulkan driver in development) that runs neural-network inference without Mesa, available for license. The licensing page is by invitation.
-- [qfx](https://qfx.gaema.ai): An exact, resizable index of 64-bit keys for membership, counting, deduplication and joins, in memory or on disk, available for license. The licensing page is by invitation.
+- [qfx](https://qfx.gaema.ai): An exact, resizable index of keys from 6 to 128 bits for membership, counting, deduplication and joins, in memory or on disk, available for license. The licensing page is by invitation.
 - [serve](https://serve.gaema.ai): A voice assistant that talks and draws. By invitation.
 - [desktop](https://desktop.gaema.ai): gaema-desktop, a voice-first desktop where people and AI agents work side by side, each agent with its own pointer, keyboard and clipboard. Runs on x86-64 laptops and on arm64 boards from 1 GB of RAM. The page is by invitation.
 - [github](https://github.com/gaema): Open-source projects and code.
