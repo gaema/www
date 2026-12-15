@@ -151,6 +151,7 @@
   .foot a:hover{text-decoration:underline}
   .foot .mono{font-family:ui-monospace,Menlo,monospace}
 </style>
+<script src="theme.js" data-key="gaema-theme"></script>
 </head>
 <body>
 <div class="top">
@@ -236,45 +237,11 @@
   </div>
 </footer>
 <script>
+// The theme is the shared gaema.ai script (theme.js, in <head>). This only
+// sends the site picker to the page it names.
 (function () {
-  var KEY = 'gaema-theme';
-  var GLYPH = { light: '\u2600', dark: '\u263e', auto: 'A' };
-  var NEXT = { light: 'dark', dark: 'auto', auto: 'light' };
-  var saved = null;
-  try { saved = localStorage.getItem(KEY); } catch (e) {}
-  if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
-  function current() { return document.documentElement.getAttribute('data-theme') || 'auto'; }
-  function systemTheme() {
-    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
-  }
-  function title(m) {
-    return 'Theme: ' + (m === 'auto' ? 'auto (system: ' + systemTheme() + ')' : m) + ' \u2014 click for ' + NEXT[m];
-  }
-  function label() {
-    var b = document.getElementById('theme-toggle'); if (!b) return;
-    var m = current(); b.textContent = GLYPH[m]; b.title = title(m); b.setAttribute('aria-label', title(m));
-  }
-  function apply(m) {
-    if (m === 'auto') document.documentElement.removeAttribute('data-theme');
-    else document.documentElement.setAttribute('data-theme', m);
-    try { m === 'auto' ? localStorage.removeItem(KEY) : localStorage.setItem(KEY, m); } catch (e) {}
-    label();
-  }
-  window.addEventListener('DOMContentLoaded', function () {
-    label();
-    var b = document.getElementById('theme-toggle');
-    if (b) b.addEventListener('click', function () { apply(NEXT[current()]); });
-    var p = document.getElementById('pick');
-    if (p) p.addEventListener('change', function () { if (p.value) location.href = p.value; });
-  });
-  // Colours follow the stylesheet. This rewrites the tooltip, which names the
-  // system theme, when the OS changes while auto is selected.
-  if (window.matchMedia) {
-    var mql = window.matchMedia('(prefers-color-scheme: dark)');
-    var onSys = function () { if (current() === 'auto') label(); };
-    if (mql.addEventListener) mql.addEventListener('change', onSys);
-    else if (mql.addListener) mql.addListener(onSys);
-  }
+  var p = document.getElementById('pick');
+  if (p) p.addEventListener('change', function () { if (p.value) location.href = p.value; });
 })();
 </script>
 </body>
