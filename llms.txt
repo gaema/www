@@ -19,7 +19,7 @@ viz and arch keep what you type and change in the browser. gaema does not receiv
 - [twod](https://twod.gaema.ai): A 2D graphics library and Linux kernel core for the image engines of Arm SoCs (convert, scale, rotate, blend and fill, batched and fenced against the display, GPU and video codecs), available for license. A document behind an invitation cookie. The page sends no prompt.
 - [beacon](https://beacon.gaema.ai): A library that runs audio, and other signals, through the sound hardware of Arm Linux boards, in development. A document behind an invitation cookie. The page sends no prompt.
 - [desktop](https://desktop.gaema.ai): gaema-desktop, a voice-first desktop where people and AI agents work side by side, each agent with its own pointer, keyboard and clipboard. Runs on x86-64 laptops and on arm64 boards from 1 GB of RAM. A document behind an invitation cookie. The page sends no prompt. The desktop runs on the user's machine.
-- [zookeeper](https://zookeeper.gaema.ai): Closed-loop optimization for the gaema engine: it tunes models on accelerators that would otherwise sit idle, and keeps only what measures faster and stays exact. A public page describing the method. The page sends nothing.
+- [zookeeper](https://zookeeper.gaema.ai): Closed-loop optimization for the gaema engine: it tunes models on accelerators that would otherwise sit idle, and keeps only what measures faster and stays exact, in development. A document behind an invitation cookie. The page sends no prompt.
 - [github](https://github.com/gaema): Open-source projects and code. GitHub hosts the repositories and sees those requests.
 
 ## Contact
