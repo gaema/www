@@ -20,7 +20,7 @@ viz and arch keep what you type and change in the browser. gaema does not receiv
 - [beacon](https://beacon.gaema.ai): A library that runs audio, and other signals, through the sound hardware of Arm Linux boards, in development. A document behind an invitation cookie. The page sends no prompt.
 - [desktop](https://desktop.gaema.ai): gaema-desktop, a voice-first desktop where people and AI agents work side by side, each agent with its own pointer, keyboard and clipboard. Runs on x86-64 laptops and on arm64 boards from 1 GB of RAM. A document behind an invitation cookie. The page sends no prompt. The desktop runs on the user's machine.
 - [zookeeper](https://zookeeper.gaema.ai): Model optimization for the gaema engine, in development. A document behind an invitation cookie. The page sends no prompt.
-- [gvc](https://gvc.gaema.ai): Neural video compression for GPUs and edge NPUs, in development. A document behind an invitation cookie. The page sends no prompt.
+- [gavic](https://gavic.gaema.ai): Audio, video, and information codec for GPUs and edge NPUs, in development. A document behind an invitation cookie. The page sends no prompt.
 - [github](https://github.com/gaema): Open-source projects and code. GitHub hosts the repositories and sees those requests.
 
 ## Contact
